@@ -1,7 +1,7 @@
 # The Late Invoice Puzzle : Madhuri Medar
 
 ## The problem,in my words
-   The challenge focuses on identifying potential issues in purchase order and invoice records used by a finance team.
+   The project focuses on identifying potential issues in purchase order and invoice records used by a finance team.
    The finance team needs a way to identify:
    1.Invoices that are paid after their due dates.
    2.Invoices that remain unpaid even after their due dates.
@@ -64,7 +64,6 @@ How to run:
 2. Open the project folder in VS Code or a terminal.
 3. Make sure both CSV files are inside the "data" folder.
 4. Run the following command in the terminal:
-
 python main.py
 
 The program reads the CSV files, performs the checks and displays the three reports in the terminal.
@@ -81,7 +80,7 @@ The following scenarios were tested:
 After testing, I restored the original sample data and verified the program's output.
 
 ## How I used AI tools
-I used chatGPT as a learning assistant during this challenge to understand the problem, learn python concepts and get guidance while developing and debugging the solution.
+I used chatGPT as a learning assistant to understand the problem, learn python concepts and get guidance while developing and debugging the solution.
 I tested the program with different scenarios, reviewed the outputs and worked through the implementation to understand how the solution works.
 
 ## What I'd do next time with more time
@@ -91,6 +90,5 @@ I tested the program with different scenarios, reviewed the outputs and worked t
 - Improve duplicate payment detection using unique payment transaction IDs.
 - Handle cases where one purchase order has multiple invoices.
 
-## Demo: <link to  a 3-5 minute video>
-[Watch the  video]
+## Demo: <watch the project walkthrough>
 Link: https://drive.google.com/file/d/1mEOW1EBZocE96lHgsqfofmvW1gZu7xUU/view?usp=sharing
