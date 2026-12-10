@@ -90,5 +90,5 @@ I tested the program with different scenarios, reviewed the outputs and worked t
 - Improve duplicate payment detection using unique payment transaction IDs.
 - Handle cases where one purchase order has multiple invoices.
 
-## Demo: <watch the project walkthrough>
+## Project Demo: <watch the project walkthrough>
 Link: https://drive.google.com/file/d/1mEOW1EBZocE96lHgsqfofmvW1gZu7xUU/view?usp=sharing
